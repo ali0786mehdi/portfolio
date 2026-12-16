@@ -1,2 +1,5 @@
-# portfolio
-This Canvas is Ali Mehdi Mirza's interactive resume. It's a single-page web app built with HTML, Tailwind CSS, and JavaScript, featuring a skill chart, project showcase, and experience timeline for a dynamic, responsive portfolio.
+# Interactive résumé prototype
+
+This is an earlier single-page portfolio experiment with a skills chart and experience timeline. Open `index.html` in a browser with internet access for the external libraries.
+
+For current projects and code samples, see [Ali Portfolio](https://github.com/ali0786mehdi/Ali_Portfolio) and [my GitHub profile](https://github.com/ali0786mehdi).
